@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deltarune - Bullet Hell</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="gameCanvas"></canvas>
+    <div id="ui">
+        <div id="characterSelect" class="screen">
+            <h1>Choose Your Character</h1>
+            <div class="character-buttons">
+                <button class="char-btn" data-character="kris">Kris</button>
+                <button class="char-btn" data-character="susie">Susie</button>
+                <button class="char-btn" data-character="ralsei">Ralsei</button>
+            </div>
+        </div>
+        <div id="gameUI" class="game-ui hidden">
+            <div class="stats">
+                <div>HP: <span id="hp">100</span></div>
+                <div>Wave: <span id="wave">1</span></div>
+                <div>Score: <span id="score">0</span></div>
+            </div>
+            <div class="attack-name" id="attackName"></div>
+        </div>
+        <div id="gameOver" class="screen hidden">
+            <h1>GAME OVER</h1>
+            <p>Final Score: <span id="finalScore">0</span></p>
+            <button id="restartBtn">Play Again</button>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>

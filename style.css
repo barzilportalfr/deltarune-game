@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+canvas {
+    border: 3px solid #fff;
+    background: #1a1a1a;
+    display: block;
+}
+
+#ui {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.screen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #1a0033 0%, #330066 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    pointer-events: all;
+    z-index: 100;
+}
+
+.screen.hidden {
+    display: none;
+    pointer-events: none;
+}
+
+#characterSelect h1,
+#gameOver h1 {
+    color: #fff;
+    font-size: 3em;
+    margin-bottom: 30px;
+    text-shadow: 0 0 20px #ff00ff;
+}
+
+#gameOver p {
+    color: #fff;
+    font-size: 1.5em;
+    margin-bottom: 30px;
+}
+
+.character-buttons {
+    display: flex;
+    gap: 30px;
+}
+
+.char-btn,
+#restartBtn {
+    padding: 15px 30px;
+    font-size: 1.2em;
+    border: 2px solid #00ffff;
+    background: rgba(0, 255, 255, 0.1);
+    color: #00ffff;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    pointer-events: all;
+}
+
+.char-btn:hover,
+#restartBtn:hover {
+    background: rgba(0, 255, 255, 0.3);
+    box-shadow: 0 0 20px #00ffff;
+}
+
+.game-ui {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: #00ffff;
+    font-size: 1.2em;
+    z-index: 50;
+}
+
+.game-ui.hidden {
+    display: none;
+}
+
+.stats {
+    margin-bottom: 20px;
+}
+
+.stats div {
+    margin: 10px 0;
+}
+
+.attack-name {
+    color: #ff00ff;
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-top: 10px;
+    animation: pulse 0.5s ease;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+#hp {
+    color: #ff0000;
+}
+
+#wave {
+    color: #ffff00;
+}
+
+#score {
+    color: #00ff00;
+}
